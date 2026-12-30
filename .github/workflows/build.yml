@@ -16,7 +16,7 @@ jobs:
           gradle-version: 9.8.0
       - run: gradle build
       - name: check jar is not empty
-        run: unzip -l build/libs/wizard-origins-1.2.0.jar | grep ru/wizorigins/WizOrigins.class
+        run: unzip -l build/libs/*.jar | grep ru/wizorigins/WizOrigins.class
       - uses: actions/upload-artifact@v4
         with:
           name: wizard-origins
